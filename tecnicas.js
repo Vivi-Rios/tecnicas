@@ -1515,7 +1515,7 @@ window.TZ_DB = {
     cost: "75 de chakra",
     damage: "Depende del efecto",
     range: "Envenenar",
-    desc: "Se agrega un sello especial al final de la secuencia de alguna técnica que el usuario esté por ejecutar, con la intención de que cuando esta se manifieste, se vea rodeada por un manto del color del veneno a elección. Bastará conque la técnica haga contacto directo con el contrincante para que los efectos del veneno actúen de inmediato. El veneno es considerado de tercera categoría y, dependiendo del color, las consecuencias variarán."
+    desc: "Se agrega un sello especial al final de la secuencia de alguna técnica por ejecutar. Al manifestarse, queda rodeada por un manto del color de veneno a elección. Bastará con que la técnica haga contacto directo con el contrincante para que los efectos del veneno actúen de inmediato. El veneno es considerado de tercera categoría y, dependiendo del color, las consecuencias variarán: Verde = 45 PV daño pasivo por 3 turnos. Azul = -15 puntos en un atributo a elección por 3 turnos. Morado = inmovilización durante 2 turnos. Efectos acumulables con otros venenos de maestría. \nEfecto extra: Envenenar."
   },
   "127": {
     name: "Doku Shūkei: Sesshoku",
@@ -1527,7 +1527,7 @@ window.TZ_DB = {
     cost: "75 de chakra",
     damage: "Depende el efecto",
     range: "Envenenar",
-    desc: "Es una variación del Doku Shūkei, solo que el método de propagación varía, pasando a ser de contacto directo a través del taijutsu o de algún bukijutsu. El usuario rodea su propio cuerpo, o algún arma que sostenga, de una capa venenosa que variará de color según el veneno a elección. Bastará conque la técnica haga contacto directo con el contrincante para que los efectos del veneno actúen de inmediato. El veneno es considerado de tercera categoría y, dependiendo del color, las consecuencias variarán."
+    desc: "Variación del Doku Shūkei, siendo también un veneno de grado 3, con propagación por contacto directo a través de taijutsu o bukijutsu. El usuario rodea su cuerpo o un arma de capa venenosa del color a elección. Verde = 40 PV daño pasivo por 3 turnos. Azul = -15 en un atributo por 3 turnos. Morado = inmovilización 2 turnos. El manto desaparece al hacer contacto con el adversario o tras 2 turnos completos. Efectos acumulables. \nEfecto extra: Envenenar."
   },
   "128": {
     name: "Tsūtonkōto",
